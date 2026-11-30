@@ -1,0 +1,18 @@
+# Build-Verzeichnisse und kompilierte Binaries
+build/
+*.o
+*.out
+*.exe
+oapw_batch
+
+# macOS / IDE-Dateien
+.DS_Store
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+
+# Große Audio-Testdateien (falls lokal vorhanden)
+*.wav
+*.flac
+*.aiff
