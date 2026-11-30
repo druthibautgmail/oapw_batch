@@ -6,7 +6,7 @@
 // 24 Bit bei unveraenderter Abtastrate. Tags und eingebettete Cover werden uebernommen,
 // Cover-Dateien (cover.jpg, folder.png, ...) mitkopiert.
 //
-// U. Thibau, 29.11.2026
+// U. Thibaut, 29.11.2026
 
 #include <algorithm>
 #include <atomic>
