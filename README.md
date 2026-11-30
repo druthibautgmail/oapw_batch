@@ -12,8 +12,8 @@ make ARCH=-mcpu=cortex-a72        # RPi4  (RPi5: cortex-a76, Mac: einfach make)
 Im Ordner liegen dieselben Dateien `RACEDspEngine.cpp/.h` und `FirEq.cpp/.h` wie in den anderen Versionen von OAPW_Player. Am Player selbst ändert sich nichts.
 
 ## Aufruf über die Kommandozeile
-## Das hier genannte Beispiel nutzt in der audiophilen HighEnd-Praxis bewährte Startparameter: 
-## Delay 68µsec, Attenuation -2.3dB, untere Trennfrequenz 600Hz, obere 3500Hz, konservativer Gain von -1.0dB um Übersteuern zu vermeiden
+# Das hier genannte Beispiel nutzt in der audiophilen HighEnd-Praxis bewährte Startparameter: 
+# Delay 68µsec, Attenuation -2.3dB, untere Trennfrequenz 600Hz, obere 3500Hz, konservativer Gain von -1.0dB um Übersteuern zu vermeiden
 
 ```bash
 ./oapw_batch --in /mnt/raid/music/flac --out /mnt/raid/music/flac_race \
